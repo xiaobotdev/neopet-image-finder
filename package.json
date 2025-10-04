@@ -1,6 +1,6 @@
 {
 	"name": "neopet-image-finder",
-	"version": "5.0.2",
+	"version": "5.0.3",
 	"description": "A small module for finding Neopet image links.",
 	"main": "index.js",
 	"scripts": {
@@ -9,34 +9,30 @@
 	},
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/dragonfire535/neopet-image-finder.git"
+		"url": "git+https://github.com/lilyissillyyy/neopet-image-finder.git"
 	},
 	"keywords": [
 		"neopet",
-		"neopets",
-		"sunnyneo"
+		"neopets"
 	],
-	"author": "dragonfire535 <danielbodendahl@gmail.com>",
+	"author": "lilyissillyyy <lilyodendahl@gmail.com>",
 	"license": "ISC",
 	"bugs": {
-		"url": "https://github.com/dragonfire535/neopet-image-finder/issues"
+		"url": "https://github.com/lilyissillyyy/neopet-image-finder/issues"
 	},
-	"homepage": "https://github.com/dragonfire535/neopet-image-finder#readme",
+	"homepage": "https://github.com/lilyissillyyy/neopet-image-finder#readme",
 	"engines": {
 		"node": ">=8"
 	},
 	"dependencies": {
-		"node-superfetch": "^0.1.7"
+		"node-superfetch": "^0.3.5",
+		"user-agents": "^1.1.667"
 	},
 	"devDependencies": {
-		"eslint": "^5.6.1",
-		"eslint-config-amber": "^2.0.0",
-		"eslint-plugin-json": "^1.2.1"
-	},
-	"eslintConfig": {
-		"extends": "amber",
-		"plugins": [
-			"json"
-		]
+		"@eslint/js": "^9.37.0",
+		"eslint": "^9.37.0",
+		"eslint-config-amber": "^2.0.4",
+		"eslint-plugin-jsonc": "^2.20.1",
+		"globals": "^16.4.0"
 	}
 }
