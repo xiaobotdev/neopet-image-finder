@@ -33,6 +33,6 @@
 		"eslint": "^9.37.0",
 		"eslint-config-amber": "^2.0.4",
 		"eslint-plugin-jsonc": "^2.20.1",
-		"globals": "^16.4.0"
+		"globals": "^17.2.0"
 	}
 }
