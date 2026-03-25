@@ -26,7 +26,7 @@
 	},
 	"dependencies": {
 		"node-superfetch": "^0.3.5",
-		"user-agents": "^1.1.667"
+		"user-agents": "^2.1.10"
 	},
 	"devDependencies": {
 		"@eslint/js": "^9.37.0",
